@@ -1,0 +1,2 @@
+%USERPROFILE%\Desktop\BASE\BASE\ATLListView\ReleaseMinSize\ATLListView.dll
+%USERPROFILE%\Desktop\ListviewATL\ReleaseMinSize\ATLListView.dll
