@@ -1,2 +1,3 @@
 %USERPROFILE%\Desktop\BASE\BASE\ATLListView\Debug\ATLListView.dll
 %USERPROFILE%\Desktop\ListviewATL\Debug\ATLListView.dll
+%USERPROFILE%\Desktop\ATLListview\Debug\ATLListView.dll
